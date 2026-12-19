@@ -1,15 +1,18 @@
-<h1 align="center">
+  <h1>
+      <a href="https://softwarelabschd.github.io/softwarelabs/">softwarelabs</a></h1>
+  <h1 align="center">
+    
+  <img src="https://softwarelabs.vercel.app/icon.svg" alt="SOFTWARELABS Logo" width="120" />
+  <br />
   SOFTWARELABS
 </h1>
 
 <h3 align="center">
   <a href="https://softwarelabs.vercel.app/">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=25&pause=1200&color=5B9BD5&center=true&vCenter=true&width=700&height=60&lines=Code.+Build.+Ship.;Production-Ready+Software.;Developer-First+Engineering.;Software+Engineered+With+Intent."
-      alt="SOFTWARELABS"
-    />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=25&amp;pause=1200&amp;color=5B9BD5&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=Code.+Build.+Ship.;Production-Ready+Software.;Developer-First+Engineering.;Software+Engineered+With+Intent." alt="SOFTWARELABS" />
   </a>
 </h3>
+
 
 <p align="center">
   <strong>ENGINEERING LAB // DEVELOPER-FIRST SOFTWARE</strong>
